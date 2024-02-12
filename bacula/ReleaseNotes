@@ -29,12 +29,12 @@ database catalog.
 If you start from scratch, you don't need to run the update_bacula_tables
 script because the create_bacula_tables script automatically creates the new
 table format.  However, if you are using a version of Bacula older than 5.0.0
-(e.g.  3.0.3) then you need to run the update_bacula_tables and the
+(e.g. 3.0.3) then you need to run the update_bacula_tables and the
 grant_bacula_privileges scripts that will be found in the <bacula>/src/cats
 directory after you run the ./configure command.
 
 As mentioned above, before running this script, please backup your catalog
-database, be sure to shutdown Bacula and be aware that running the script can
+database. Be sure to shutdown Bacula and be aware that running the script can
 take some time depending on your database size.
 
 
@@ -58,7 +58,7 @@ Release 13.0.4 / 12 February 2024
  - baculum: Add director time endpoint
  - baculum: Add documentation for client parameter in objects endpoint
  - baculum: Add documentation for os and version filters in clients endpoint
- - baculum: Add endpoint to check disk archive device prformance on storage daemon host
+ - baculum: Add endpoint to check disk archive device performance on storage daemon host
  - baculum: Add endpoint to list files and dirs on storage daemon host
  - baculum: Add file events API endpoint
  - baculum: Add filename and path properties to fileevent endpoints
@@ -102,7 +102,7 @@ Release 13.0.4 / 12 February 2024
  - baculum: Add sorting parameters to volumes overview endpoint
  - baculum: Add storage resnames endpoint
  - baculum: Add support for ALL action in console ACL
- - baculum: Add to grup function sorting group capability
+ - baculum: Add to group function sorting group capability
  - baculum: Add volume names endpoint
  - baculum: Change M365 tenants endpoint output to contain tenant names
  - baculum: Fix content field in job record
