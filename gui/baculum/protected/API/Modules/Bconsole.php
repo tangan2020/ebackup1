@@ -101,6 +101,7 @@ class Bconsole extends APIModule {
 		'.query',
 		'.jlist',
 		'.search',
+		'@output',
 		'@putfile',
 		'cloud',
 		'time',
